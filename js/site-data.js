@@ -7,12 +7,8 @@
    Kursi (22) and Ein Gev (27) are the Kinneret times. They are not repeated
    as a hero slogan. If you remeasure them, edit only those PLACES entries.
 
-   TODO(owner): cabinCoordinates is the cabin door, not the gate.
-   Leave it null until you have checked the pin while standing at the cabin.
-   Until then placeQuery is the moshav entrance gate (no street address;
-   the cabins are about 100 meters from that gate).
-   A Google listing has shown 32.830254, 35.784341. That pin is NOT confirmed.
-   Do not paste it here until you have checked it.
+   cabinCoordinates is the owner's Google listing pin, confirmed 30 Nov 2026
+   (https://maps.app.goo.gl/2Yvv7XaReFmtM55DA). 32.8302539, 35.7843412.
 */
 window.SITE = {
   phoneDisplay: "050-460-6674",
@@ -22,7 +18,7 @@ window.SITE = {
   contactNameEn: "Dan",
   placeQuery: "שער הכניסה למושב נוב, רמת הגולן",
   placeQueryEn: "Moshav Nov entrance gate, Golan Heights",
-  cabinCoordinates: null
+  cabinCoordinates: { lat: 32.8302539, lng: 35.7843412 }
 };
 
 /* category: Hebrew group title. categoryEn: English group title.

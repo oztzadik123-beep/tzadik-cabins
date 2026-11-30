@@ -83,7 +83,7 @@ img{max-width:100%;height:auto;display:block}
 <noscript><link rel="stylesheet" href="css/styles.css"></noscript>
 <!--
   TODO(owner) — לא להציג לאורחים, רק למלא כשיש תשובה:
-  - קואורדינטות הדלת: js/site-data.js → cabinCoordinates. עד אז הניווט הוא לשער הכניסה למושב.
+  - קואורדינטות: js/site-data.js → cabinCoordinates (סיכת הבעלים, 30.11.2026).
   - תמונות טובות יותר: images/README.txt. פתיח האתר הוא התמונה המקורית מהאתר הקודם (photos/13, images/cabins/golden-hour.webp). היא כוללת את הדק; הג'קוזי מופיע גם בגלריה.
   - מקום ישיבה לארוחה של עד 16, או חדר התכנסות. לא כתוב באתר שיש.
   - הכרם: "כרם ענבי יין משפחתי", בלי "אורגני" ובלי "מרלו", עד שזה מאושר.
@@ -627,11 +627,11 @@ img{max-width:100%;height:auto;display:block}
       <h2>הגעה</h2>
       <p class="lede">אין כתובת רחוב – אנחנו כ־100 מטר משער הכניסה למושב נוב.</p>
       <p>אפשר להשאיר את הרכב בחניה שליד שער המושב, כ־100 מטר הליכה מהבקתות – נוח מאוד למי שרוצה לצאת לטיולים גם בשבת בלי לנסוע בתוך המושב. הרבה אורחים עושים כך.</p>
-      <p>הניווט מוביל לשער הכניסה למושב. לסיכה חיה על הבית, בקשו מאיתנו בוואטסאפ.</p>
-      <iframe id="map-frame" class="map-frame" title="מפה של שער הכניסה למושב נוב" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%9E%D7%95%D7%A9%D7%91%20%D7%A0%D7%95%D7%91%2C%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%92%D7%95%D7%9C%D7%9F&amp;hl=he&amp;z=15&amp;output=embed"></iframe>
+      <p>הניווט מוביל לסיכה של הבקתות.</p>
+      <a class="map-frame map-static" data-map="google" href="https://www.google.com/maps/search/?api=1&amp;query=32.8302539,35.7843412" target="_blank" rel="noopener">פתחו את המפה</a>
       <div class="actions on-cream" style="margin-top:1rem">
-        <a class="btn btn-wood" data-map="waze" href="https://waze.com/ul?q=%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%9E%D7%95%D7%A9%D7%91%20%D7%A0%D7%95%D7%91%2C%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%92%D7%95%D7%9C%D7%9F&amp;navigate=yes" target="_blank" rel="noopener">ניווט לשער</a>
-        <a class="btn btn-line" data-map="google" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%9E%D7%95%D7%A9%D7%91%20%D7%A0%D7%95%D7%91%2C%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%92%D7%95%D7%9C%D7%9F" target="_blank" rel="noopener">גוגל מפות</a>
+        <a class="btn btn-wood" data-map="waze" href="https://waze.com/ul?ll=32.8302539,35.7843412&amp;navigate=yes" target="_blank" rel="noopener">ניווט</a>
+        <a class="btn btn-line" data-map="google" href="https://www.google.com/maps/search/?api=1&amp;query=32.8302539,35.7843412" target="_blank" rel="noopener">גוגל מפות</a>
       </div>
     </div>
   </section>
@@ -750,7 +750,7 @@ img{max-width:100%;height:auto;display:block}
 <nav class="dock" aria-label="פעולות מהירות">
   <a class="wa" data-wa href="https://wa.me/972504606674?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%93%D7%9F%2C%20%D7%9E%D7%AA%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D%20%D7%91%D7%91%D7%A7%D7%AA%D7%95%D7%AA%20%D7%A6%D7%93%D7%99%D7%A7%20%D7%9B%D7%AA%D7%9E%D7%A8%20%D7%91%D7%A0%D7%95%D7%91.%0A%D7%91%D7%A7%D7%AA%D7%94%20%D7%90%D7%97%D7%AA%20%D7%90%D7%95%20%D7%A9%D7%AA%D7%99%D7%94%D7%9F%3A%20%0A%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%0A%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%91%D7%95%D7%92%D7%A8%D7%99%D7%9D%3A%20%0A%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%95%D7%92%D7%99%D7%9C%D7%90%D7%99%D7%9D%3A%20%0A%D7%A9%D7%95%D7%91%D7%A8%20%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D%3A%20%D7%9B%D7%9F/%D7%9C%D7%90" target="_blank" rel="noopener">וואטסאפ</a>
   <a class="call" href="tel:+972504606674">חיוג</a>
-  <a class="go" data-map="waze" href="https://waze.com/ul?q=%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%9E%D7%95%D7%A9%D7%91%20%D7%A0%D7%95%D7%91%2C%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%92%D7%95%D7%9C%D7%9F&amp;navigate=yes" target="_blank" rel="noopener">ניווט</a>
+  <a class="go" data-map="waze" href="https://waze.com/ul?ll=32.8302539,35.7843412&amp;navigate=yes" target="_blank" rel="noopener">ניווט</a>
 </nav>
 
 <dialog id="lightbox" aria-label="תמונה מוגדלת">

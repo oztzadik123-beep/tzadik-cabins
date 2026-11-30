@@ -522,6 +522,7 @@ input, select {
   border-radius: 16px;
   background: #ddd;
 }
+a.map-frame { display:flex; align-items:center; justify-content:center; border:1px solid var(--line); background:#e8e2d6; color:var(--forest); font-weight:700; text-decoration:none; }
 .policy h3 { font-size: 1.15rem; }
 .policy + .policy { margin-top: 0.8rem; }
 .fine { font-size: 1rem; color: var(--muted); }
