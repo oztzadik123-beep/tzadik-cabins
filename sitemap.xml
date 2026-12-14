@@ -1,15 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tzadikcabins.co.il/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/og/share.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/exterior-pergola.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/loft-mattresses.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/wine-welcome.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/hammock-tree.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/side-view.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/dining-wide.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/area/golan-landscape.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/kitchenette.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/sunset-palm.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/exterior-path.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/area/spring.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/bedroom-cozy.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/dining-window.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/vineyard-sunset.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/golden-hour.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="he" href="https://tzadikcabins.co.il/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tzadikcabins.co.il/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tzadikcabins.co.il/"/>
   </url>
   <url>
     <loc>https://tzadikcabins.co.il/en.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/og/share.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/exterior-pergola.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/loft-mattresses.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/wine-welcome.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/hammock-tree.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/side-view.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/dining-wide.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/area/golan-landscape.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/kitchenette.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/sunset-palm.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/exterior-path.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/area/spring.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/bedroom-cozy.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/dining-window.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/garden/vineyard-sunset.webp</image:loc></image:image>
+    <image:image><image:loc>https://tzadikcabins.co.il/images/cabins/golden-hour.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="he" href="https://tzadikcabins.co.il/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tzadikcabins.co.il/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tzadikcabins.co.il/"/>
